@@ -82,6 +82,9 @@ focus:      AI / ML, Systems, Full-Stack Web
 
 <div align="center">
 
+  <a href="https://github.com/ZacharyTChung/why-we-watch">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=ZacharyTChung&repo=why-we-watch&theme=tokyonight&hide_border=true" />
+  </a>
   <a href="https://github.com/ZacharyTChung/decID">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=ZacharyTChung&repo=decID&theme=tokyonight&hide_border=true" />
   </a>
@@ -96,9 +99,6 @@ focus:      AI / ML, Systems, Full-Stack Web
   </a>
   <a href="https://github.com/ZacharyTChung/shadowbox">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=ZacharyTChung&repo=shadowbox&theme=tokyonight&hide_border=true" />
-  </a>
-  <a href="https://github.com/ZacharyTChung/profbench">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=ZacharyTChung&repo=profbench&theme=tokyonight&hide_border=true" />
   </a>
 
 </div>
