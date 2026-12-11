@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 320" width="100%" role="img" aria-labelledby="t d">
   <title id="t">Contribution activity · last 30 days</title>
-  <desc id="d">Daily GitHub contributions for ZacharyTChung from 2026-11-11 to 2026-12-10: 120 total, peak 16 on 2026-12-09.</desc>
+  <desc id="d">Daily GitHub contributions for ZacharyTChung from 2026-11-12 to 2026-12-11: 119 total, peak 16 on 2026-12-09.</desc>
   <defs>
     <linearGradient id="wash" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#bf91f3" stop-opacity="0.22" />
@@ -26,7 +26,7 @@
   <rect width="880" height="320" rx="6" fill="#1a1b27" />
 
   <text class="title" x="60" y="30">Contribution activity</text>
-  <text class="sub" x="60" y="50">Nov 11 – Dec 10, 2026  ·  120 contributions  ·  peak 16 on Dec 9</text>
+  <text class="sub" x="60" y="50">Nov 12 – Dec 11, 2026  ·  119 contributions  ·  peak 16 on Dec 9</text>
 
   <g class="grid">
     <line x1="60" y1="276.0" x2="852" y2="276.0" />
@@ -41,24 +41,24 @@
     <text x="48" y="178.0" text-anchor="end">10</text>
     <text x="48" y="127.0" text-anchor="end">15</text>
     <text x="48" y="76.0" text-anchor="end">20</text>
-    <text x="87.31" y="300" text-anchor="middle">Nov 12</text>
-    <text x="278.48" y="300" text-anchor="middle">Nov 19</text>
-    <text x="469.66" y="300" text-anchor="middle">Nov 26</text>
-    <text x="660.83" y="300" text-anchor="middle">Dec 3</text>
-    <text x="852.0" y="300" text-anchor="middle">Dec 10</text>
+    <text x="87.31" y="300" text-anchor="middle">Nov 13</text>
+    <text x="278.48" y="300" text-anchor="middle">Nov 20</text>
+    <text x="469.66" y="300" text-anchor="middle">Nov 27</text>
+    <text x="660.83" y="300" text-anchor="middle">Dec 4</text>
+    <text x="852.0" y="300" text-anchor="middle">Dec 11</text>
   </g>
 
-  <path class="area" d="M60.0 245.4 L87.31 235.2 L114.62 245.4 L141.93 235.2 L169.24 245.4 L196.55 245.4 L223.86 245.4 L251.17 214.8 L278.48 245.4 L305.79 245.4 L333.1 245.4 L360.41 245.4 L387.72 245.4 L415.03 245.4 L442.34 245.4 L469.66 245.4 L496.97 245.4 L524.28 245.4 L551.59 245.4 L578.9 153.6 L606.21 255.6 L633.52 245.4 L660.83 255.6 L688.14 245.4 L715.45 245.4 L742.76 245.4 L770.07 265.8 L797.38 153.6 L824.69 112.8 L852.0 265.8 L852.0 276.0 L60.0 276.0 Z" />
-  <path class="line" d="M60.0 245.4 L87.31 235.2 L114.62 245.4 L141.93 235.2 L169.24 245.4 L196.55 245.4 L223.86 245.4 L251.17 214.8 L278.48 245.4 L305.79 245.4 L333.1 245.4 L360.41 245.4 L387.72 245.4 L415.03 245.4 L442.34 245.4 L469.66 245.4 L496.97 245.4 L524.28 245.4 L551.59 245.4 L578.9 153.6 L606.21 255.6 L633.52 245.4 L660.83 255.6 L688.14 245.4 L715.45 245.4 L742.76 245.4 L770.07 265.8 L797.38 153.6 L824.69 112.8 L852.0 265.8" />
+  <path class="area" d="M60.0 235.2 L87.31 245.4 L114.62 235.2 L141.93 245.4 L169.24 245.4 L196.55 245.4 L223.86 214.8 L251.17 245.4 L278.48 245.4 L305.79 245.4 L333.1 245.4 L360.41 245.4 L387.72 245.4 L415.03 245.4 L442.34 245.4 L469.66 245.4 L496.97 245.4 L524.28 245.4 L551.59 153.6 L578.9 255.6 L606.21 245.4 L633.52 255.6 L660.83 245.4 L688.14 245.4 L715.45 245.4 L742.76 265.8 L770.07 153.6 L797.38 112.8 L824.69 245.4 L852.0 276.0 L852.0 276.0 L60.0 276.0 Z" />
+  <path class="line" d="M60.0 235.2 L87.31 245.4 L114.62 235.2 L141.93 245.4 L169.24 245.4 L196.55 245.4 L223.86 214.8 L251.17 245.4 L278.48 245.4 L305.79 245.4 L333.1 245.4 L360.41 245.4 L387.72 245.4 L415.03 245.4 L442.34 245.4 L469.66 245.4 L496.97 245.4 L524.28 245.4 L551.59 153.6 L578.9 255.6 L606.21 245.4 L633.52 255.6 L660.83 245.4 L688.14 245.4 L715.45 245.4 L742.76 265.8 L770.07 153.6 L797.38 112.8 L824.69 245.4 L852.0 276.0" />
   <g>
-    <circle class="dot" cx="60.0" cy="245.4" r="4" />
-    <circle class="dot" cx="87.31" cy="235.2" r="4" />
-    <circle class="dot" cx="114.62" cy="245.4" r="4" />
-    <circle class="dot" cx="141.93" cy="235.2" r="4" />
+    <circle class="dot" cx="60.0" cy="235.2" r="4" />
+    <circle class="dot" cx="87.31" cy="245.4" r="4" />
+    <circle class="dot" cx="114.62" cy="235.2" r="4" />
+    <circle class="dot" cx="141.93" cy="245.4" r="4" />
     <circle class="dot" cx="169.24" cy="245.4" r="4" />
     <circle class="dot" cx="196.55" cy="245.4" r="4" />
-    <circle class="dot" cx="223.86" cy="245.4" r="4" />
-    <circle class="dot" cx="251.17" cy="214.8" r="4" />
+    <circle class="dot" cx="223.86" cy="214.8" r="4" />
+    <circle class="dot" cx="251.17" cy="245.4" r="4" />
     <circle class="dot" cx="278.48" cy="245.4" r="4" />
     <circle class="dot" cx="305.79" cy="245.4" r="4" />
     <circle class="dot" cx="333.1" cy="245.4" r="4" />
@@ -69,20 +69,21 @@
     <circle class="dot" cx="469.66" cy="245.4" r="4" />
     <circle class="dot" cx="496.97" cy="245.4" r="4" />
     <circle class="dot" cx="524.28" cy="245.4" r="4" />
-    <circle class="dot" cx="551.59" cy="245.4" r="4" />
-    <circle class="dot" cx="578.9" cy="153.6" r="4" />
-    <circle class="dot" cx="606.21" cy="255.6" r="4" />
-    <circle class="dot" cx="633.52" cy="245.4" r="4" />
-    <circle class="dot" cx="660.83" cy="255.6" r="4" />
+    <circle class="dot" cx="551.59" cy="153.6" r="4" />
+    <circle class="dot" cx="578.9" cy="255.6" r="4" />
+    <circle class="dot" cx="606.21" cy="245.4" r="4" />
+    <circle class="dot" cx="633.52" cy="255.6" r="4" />
+    <circle class="dot" cx="660.83" cy="245.4" r="4" />
     <circle class="dot" cx="688.14" cy="245.4" r="4" />
     <circle class="dot" cx="715.45" cy="245.4" r="4" />
-    <circle class="dot" cx="742.76" cy="245.4" r="4" />
-    <circle class="dot" cx="770.07" cy="265.8" r="4" />
-    <circle class="dot" cx="797.38" cy="153.6" r="4" />
-    <circle class="dot" cx="824.69" cy="112.8" r="4" />
-    <circle class="dot" cx="852.0" cy="265.8" r="4" />
+    <circle class="dot" cx="742.76" cy="265.8" r="4" />
+    <circle class="dot" cx="770.07" cy="153.6" r="4" />
+    <circle class="dot" cx="797.38" cy="112.8" r="4" />
+    <circle class="dot" cx="824.69" cy="245.4" r="4" />
+    <circle class="dot" cx="852.0" cy="276.0" r="4" />
   </g>
   <g class="label">
-    <text x="824.69" y="101.8" text-anchor="middle">16</text>
+    <text x="797.38" y="101.8" text-anchor="middle">16</text>
+    <text x="852.0" y="265.0" text-anchor="middle">0</text>
   </g>
 </svg>
